@@ -5,8 +5,17 @@ const options = {
         openapi: '3.0.0',
         info: {
             title: 'API de Alunos',
-            version: '1.0.0',
+            version: '1.1.0',
             description: 'API para gerenciamento de alunos'
+        },
+        components: {
+            securitySchemes: {
+                bearerAuth: {
+                    type: 'http',
+                    scheme: 'bearer',
+                    bearerFormat: 'JWT'
+                }
+            }
         },
         servers: [
             {
