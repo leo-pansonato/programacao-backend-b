@@ -2,7 +2,8 @@ import { Request, Response } from "express"
 import jwt from "jsonwebtoken"
 import bcrypt from "bcryptjs"
 
-const JWT_SECRET = process.env.JWT_SECRET || "se é louco";
+const { JWT_SECRET = "se é louco" } = process.env;
+
 
 interface ILoginUser {
     id: number;
